@@ -11,7 +11,7 @@ Semejanzas:
    Plazo de Respuesta:Hasta 8 días hábiles. Aparece confuso e incongruente (Art.40 y 41)
 
 * Uruguay: Solicitud escrita ante el titular del organismo. 
-  Plazo de Respuesta: Hasta 20 días hábilies.
+  Plazo de Respuesta: Hasta 20 días hábiles.
 
 * Ecuador: Solicitud escrita ante el titular del organismo. 
   Plazo de Respuesta: Hasta 10 días.
